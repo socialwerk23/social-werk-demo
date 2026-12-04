@@ -1,7 +1,7 @@
 # Hinweise für Claude
 
 Dieses Repository enthält Website-Entwürfe der Agentur Social Werk für ihre Kunden.
-Alles unter `public/` wird automatisch per Cloudflare Pages unter https://demo.social-werk.de veröffentlicht,
+Alles unter `public/` wird automatisch über den Cloudflare Worker `social-werk-demo` (Konfiguration: `wrangler.jsonc`) unter https://demo.social-werk.de veröffentlicht,
 sobald auf `main` gepusht wird.
 
 - Jeder Kunde bekommt einen eigenen Ordner `public/<kundenname>/` mit einer `index.html`.

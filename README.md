@@ -20,7 +20,6 @@ public/              ← wird von Cloudflare Pages ausgeliefert
 
 ## Cloudflare-Einstellungen
 
-- Framework preset: None
-- Build command: leer
-- Build output directory: `public`
-- Production branch: `main`
+Cloudflare Worker `social-werk-demo` mit Git-Anbindung (Workers Builds), Branch `main`.
+Die Konfiguration steht in `wrangler.jsonc`: Der Worker liefert nur die statischen Dateien aus `public/` aus.
+Eigene Domain: demo.social-werk.de
