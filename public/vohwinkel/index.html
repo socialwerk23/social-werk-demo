@@ -380,9 +380,11 @@ footer a:hover{color:#fff}
 <meta name="theme-color" content="#0c1430">
 <script>
 function openLegal(id){var d=document.getElementById(id);if(d&&d.showModal){d.showModal();return false}return true}
+function mailAddr(){return "ed.lekniwhov-ortkele@ofni".split("").reverse().join("")}
+document.addEventListener('DOMContentLoaded',function(){[].forEach.call(document.querySelectorAll('[data-e]'),function(el){var a=el.getAttribute('data-e').split('').reverse().join('');if(el.tagName==='A'){el.href='mailto:'+a;if(!el.querySelector('b,span'))el.textContent=a}else{el.textContent=a}})});
 function sendForm(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
 var body='Anliegen: '+g('a')+'\nName: '+g('n')+'\nTelefon: '+g('t')+'\nE-Mail: '+g('e')+'\n\n'+g('m');
-location.href='mailto:info@elektro-vohwinkel.de?subject='+encodeURIComponent('Anfrage über die Website: '+g('a'))+'&body='+encodeURIComponent(body);
+location.href='mailto:'+mailAddr()+'?subject='+encodeURIComponent('Anfrage über die Website: '+g('a'))+'&body='+encodeURIComponent(body);
 e.target.querySelector('button').textContent='Danke! Ihr E-Mail-Programm öffnet sich …';return false}
 document.addEventListener('click',function(e){var a=e.target.closest('nav a');if(a)document.getElementById('nav').classList.remove('open')});
 (function(){
@@ -644,7 +646,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('nav a');if
       </form>
       <div class="cards">
         <a class="kc hot" href="tel:+49203371688"><span class="ki"><svg class="ico"><use href="#i-phone"/></svg></span><div><small>Telefon</small><b>0203 37 16 88</b><span>Am schnellsten erreichen Sie uns telefonisch.</span></div></a>
-        <a class="kc" href="mailto:info@elektro-vohwinkel.de"><span class="ki"><svg class="ico"><use href="#i-mail"/></svg></span><div><small>E-Mail</small><b>info@elektro-vohwinkel.de</b></div></a>
+        <a class="kc" href="#kontakt" data-e="ed.lekniwhov-ortkele@ofni"><span class="ki"><svg class="ico"><use href="#i-mail"/></svg></span><div><small>E-Mail</small><b data-e="ed.lekniwhov-ortkele@ofni">info (at) elektro-vohwinkel.de</b></div></a>
         <div class="kc"><span class="ki"><svg class="ico"><use href="#i-pin"/></svg></span><div><small>Adresse</small><b>Duissernstraße 42</b><span>47058 Duisburg</span></div></div>
         <div class="kc"><span class="ki"><svg class="ico"><use href="#i-clock"/></svg></span><div><small>Öffnungszeiten</small><b>Mo–Fr · Termine nach Absprache</b><span>Rufen Sie uns an – wir finden einen passenden Termin.</span></div></div>
         <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Elektro+Vohwinkel+Duissernstra%C3%9Fe+42+47058+Duisburg" target="_blank" rel="noopener"><div class="pin"><svg class="ico"><use href="#i-pin"/></svg>Elektro Vohwinkel · Duissernstraße 42</div><span class="route">Route planen <svg class="ico" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></a>
@@ -662,7 +664,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('nav a');if
         <p>Ihr Elektro-Meisterbetrieb in Duisburg – seit 1953. Für Kunden im Raum Duisburg, Mülheim und Oberhausen.</p>
         <div class="social"><a href="https://www.facebook.com/profile.php?id=100057637570077" target="_blank" rel="noopener" aria-label="Elektro Vohwinkel auf Facebook"><svg class="ico"><use href="#i-fb"/></svg></a><a href="https://www.instagram.com/elektro.vohwinkel/" target="_blank" rel="noopener" aria-label="Elektro Vohwinkel auf Instagram"><svg class="ico"><use href="#i-ig"/></svg></a></div>
       </div>
-      <div><h4>Kontakt</h4><ul><li><a href="tel:+49203371688">0203 37 16 88</a></li><li><a href="mailto:info@elektro-vohwinkel.de">info@elektro-vohwinkel.de</a></li><li>Duissernstraße 42<br>47058 Duisburg</li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+49203371688">0203 37 16 88</a></li><li><a href="#kontakt" data-e="ed.lekniwhov-ortkele@ofni">info (at) elektro-vohwinkel.de</a></li><li>Duissernstraße 42<br>47058 Duisburg</li></ul></div>
       <div><h4>Leistungen</h4><ul><li><a href="#leistungen">Kundendienst &amp; Reparatur</a></li><li><a href="#leistungen">Altbausanierung</a></li><li><a href="#leistungen">Elektroinstallation</a></li><li><a href="#leistungen">Ladeinfrastruktur &amp; Wallbox</a></li><li><a href="#leistungen">EDV &amp; Videoüberwachung</a></li><li><a href="#leistungen">Smart Home (KNX &amp; eQ-3)</a></li></ul></div>
       <div><h4>Unternehmen</h4><ul><li><a href="#geschichte">Seit 1953</a></li><li><a href="#ueber-uns">Über uns</a></li><li><a href="#karriere">Karriere</a></li><li><a href="#impressum" onclick="return openLegal('impressum')">Impressum</a></li><li><a href="#datenschutz" onclick="return openLegal('datenschutz')">Datenschutz</a></li></ul></div>
     </div>
@@ -676,7 +678,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('nav a');if
   <h4>Angaben gemäß § 5 DDG</h4>
   <p>Elektro Vohwinkel, Elektrotechnikbetrieb e. K.<br>Inhaber: Guido Anger<br>Duissernstraße 42<br>47058 Duisburg</p>
   <h4>Kontakt</h4>
-  <p>Telefon: 0203 37 16 88<br>E-Mail: info@elektro-vohwinkel.de</p>
+  <p>Telefon: 0203 37 16 88<br>E-Mail: <span data-e="ed.lekniwhov-ortkele@ofni">info (at) elektro-vohwinkel.de</span></p>
   <h4>Registereintrag</h4>
   <p>Eingetragen im Handelsregister<br>Registergericht: Amtsgericht Duisburg<br>Registernummer: HRA 10017</p>
   <h4>Umsatzsteuer-ID</h4>
@@ -691,7 +693,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('nav a');if
   <button class="lx" onclick="this.closest('dialog').close()" aria-label="Schließen">×</button>
   <h2>Datenschutzerklärung</h2>
   <h4>1. Verantwortlicher</h4>
-  <p>Elektro Vohwinkel, Elektrotechnikbetrieb e. K., Inhaber Guido Anger, Duissernstraße 42, 47058 Duisburg, Telefon 0203 37 16 88, info@elektro-vohwinkel.de</p>
+  <p>Elektro Vohwinkel, Elektrotechnikbetrieb e. K., Inhaber Guido Anger, Duissernstraße 42, 47058 Duisburg, Telefon 0203 37 16 88, <span data-e="ed.lekniwhov-ortkele@ofni">info (at) elektro-vohwinkel.de</span></p>
   <h4>2. Keine Cookies, kein Tracking</h4>
   <p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Trackingdienste und lädt keine Inhalte von Drittanbietern. Schriften und Bilder werden direkt von unserem Server geladen. Deshalb gibt es auch kein Cookie-Banner.</p>
   <h4>3. Hosting bei STRATO</h4>
