@@ -14,9 +14,7 @@ sobald auf `main` gepusht wird.
 - Nach dem Push dem Nutzer den Link nennen: https://demo.social-werk.de/<kundenname>/
 - Keine Zugangsdaten, Steuer-IDs oder internen Notizen ins Repository legen – alles unter `public/` ist öffentlich erreichbar.
 
-## Live-Websites (`sites/`)
+## Live-Websites
 
-- `sites/<kunde>/` enthält LIVE-Websites von Kunden. Ein Push auf `main` geht dort sofort online.
-- Live-Seiten haben KEIN `noindex` (sie sollen bei Google gefunden werden) und ein Canonical auf die Kundendomain.
-- Änderungen an Live-Seiten vor dem Push mit dem Nutzer abstimmen.
-- Entwurf (`public/<kunde>/`) und Live-Seite (`sites/<kunde>/public/`) getrennt halten.
+Live-Websites von Kunden liegen NICHT hier, sondern in eigenen Repositorys (z. B. socialwerk23/elektro-vohwinkel).
+Dieses Repository enthält nur Entwürfe unter `public/<kunde>/`, alle mit noindex.

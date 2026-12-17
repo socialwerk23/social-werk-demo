@@ -26,11 +26,9 @@ Eigene Domain: demo.social-werk.de
 
 ## Live-Websites von Kunden
 
-Fertige Kundenseiten liegen getrennt von den Entwürfen unter `sites/<kunde>/`.
-Jede Live-Seite hat ihre eigene `wrangler.jsonc` und einen eigenen Cloudflare Worker,
-der mit diesem Repository verbunden ist und als **Root directory** `sites/<kunde>` nutzt.
-Der Demo-Worker liefert nur `public/` aus – `sites/` ist dort nicht erreichbar.
+Fertige Kundenseiten bekommen ein eigenes Repository und einen eigenen Cloudflare Worker.
+Dieses Repository enthält nur Entwürfe (mit noindex).
 
-| Kunde | Ordner | Worker | Domain |
+| Kunde | Repository | Worker | Domain |
 |---|---|---|---|
-| Elektro Vohwinkel | `sites/elektro-vohwinkel` | `elektro-vohwinkel` | www.elektro-vohwinkel.de |
+| Elektro Vohwinkel | socialwerk23/elektro-vohwinkel | `elektro-vohwinkel` | www.elektro-vohwinkel.de |
