@@ -13,3 +13,10 @@ sobald auf `main` gepusht wird.
   keine eingebetteten Karten) – Kunden aus dem Handwerk wurden schon wegen solcher Dinge abgemahnt.
 - Nach dem Push dem Nutzer den Link nennen: https://demo.social-werk.de/<kundenname>/
 - Keine Zugangsdaten, Steuer-IDs oder internen Notizen ins Repository legen – alles unter `public/` ist öffentlich erreichbar.
+
+## Live-Websites (`sites/`)
+
+- `sites/<kunde>/` enthält LIVE-Websites von Kunden. Ein Push auf `main` geht dort sofort online.
+- Live-Seiten haben KEIN `noindex` (sie sollen bei Google gefunden werden) und ein Canonical auf die Kundendomain.
+- Änderungen an Live-Seiten vor dem Push mit dem Nutzer abstimmen.
+- Entwurf (`public/<kunde>/`) und Live-Seite (`sites/<kunde>/public/`) getrennt halten.
